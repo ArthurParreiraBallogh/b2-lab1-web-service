@@ -1,0 +1,103 @@
+### EMPRESAS ###
+
+# Listar Empresas
+GET http://localhost:8080/empresas
+
+###
+# Criar Empresa
+POST http://localhost:8080/empresas
+Content-Type: application/json
+
+{
+  "id": 6,
+  "nome": "Zeta Inovação",
+  "cnpj": "99.888.777/0001-22",
+  "emailContato": "contato@zetainovacao.com"
+}
+
+###
+# Atualizar Empresa (ID 1)
+PUT http://localhost:8080/empresas/1
+Content-Type: application/json
+
+{
+  "nome": "Empresa Alfa Modificada",
+  "cnpj": "12.345.678/0001-90",
+  "emailContato": "novoemail@empresa-alfa.com"
+}
+
+###
+# Deletar Empresa (ID 2)
+DELETE http://localhost:8080/empresas/2
+
+
+### ESTUDANTES ###
+
+# Listar Estudantes
+GET http://localhost:8080/estudantes
+
+###
+# Criar Estudante
+POST http://localhost:8080/estudantes
+Content-Type: application/json
+
+{
+  "id": 11,
+  "nome": "Novo Aluno",
+  "email": "novo@email.com",
+  "nascimento": "2005-01-01",
+  "anoIngresso": 2024
+}
+
+###
+# Atualizar Estudante (ID 1)
+PUT http://localhost:8080/estudantes/1
+Content-Type: application/json
+
+{
+  "nome": "Ana Paula Souza Atualizada",
+  "email": "ana.nova@email.com",
+  "nascimento": "2002-03-15",
+  "anoIngresso": 2020
+}
+
+###
+# Deletar Estudante (ID 3)
+DELETE http://localhost:8080/estudantes/3
+
+
+### VAGAS ###
+
+# Listar Vagas
+GET http://localhost:8080/vagas
+
+###
+# Criar Vaga
+POST http://localhost:8080/vagas
+Content-Type: application/json
+
+{
+  "id": 8,
+  "titulo": "DevOps Engineer",
+  "descricao": "Automação de infraestrutura e CI/CD.",
+  "publicacao": "2025-10-10",
+  "ativo": true,
+  "idEmpresa": 1
+}
+
+###
+# Atualizar Vaga (ID 1)
+PUT http://localhost:8080/vagas/1
+Content-Type: application/json
+
+{
+  "titulo": "Desenvolvedor Java Sênior",
+  "descricao": "Atuação em projetos complexos de backend.",
+  "publicacao": "2025-10-01",
+  "ativo": true,
+  "idEmpresa": 1
+}
+
+###
+# Deletar Vaga (ID 5)
+DELETE http://localhost:8080/vagas/5
